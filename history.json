@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-11-25T23:59:49.893780",
-    "top_id": "s19",
-    "bottom_id": "s21",
-    "shoe_id": "s1",
-    "outer_id": "s16"
-  },
-  {
-    "date": "2026-11-26T02:29:15.067760",
-    "top_id": "s36",
-    "bottom_id": "s35",
-    "shoe_id": "s1",
-    "outer_id": "s8"
-  },
-  {
     "date": "2026-11-26T22:59:39.787263",
     "top_id": "s38",
     "bottom_id": "s24",
@@ -68,5 +54,12 @@
     "bottom_id": "s24",
     "shoe_id": "s1",
     "outer_id": "s6"
+  },
+  {
+    "date": "2026-12-01T09:06:33.389215",
+    "top_id": "s33",
+    "bottom_id": "s23",
+    "shoe_id": "s1",
+    "outer_id": "s12"
   }
 ]
