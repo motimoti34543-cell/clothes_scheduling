@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-28T02:13:35.000276",
-    "top_id": "s9",
-    "bottom_id": "s25",
-    "shoe_id": "s1",
-    "outer_id": "s5"
-  },
-  {
     "date": "2026-11-29T00:50:20.475878",
     "top_id": "s39",
     "bottom_id": "s21",
@@ -68,5 +61,12 @@
     "bottom_id": "s27",
     "shoe_id": "s1",
     "outer_id": "s17"
+  },
+  {
+    "date": "2026-12-03T20:18:57.020158",
+    "top_id": "s38",
+    "bottom_id": "s25",
+    "shoe_id": "s1",
+    "outer_id": "s5"
   }
 ]
